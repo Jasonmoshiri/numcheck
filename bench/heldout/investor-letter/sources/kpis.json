@@ -1,0 +1,10 @@
+{
+  "company": "Orchard Health",
+  "note": "A made-up company.",
+  "currency": "USD",
+  "years": [
+    {"year": "2023", "arr_usd_millions": 88.2, "customers": 1150, "net_revenue_retention_pct": 112, "gross_margin_pct": 69.5, "employees": 241},
+    {"year": "2024", "arr_usd_millions": 130.6, "customers": 2410, "net_revenue_retention_pct": 118, "gross_margin_pct": 71.0, "employees": 328},
+    {"year": "2025", "arr_usd_millions": 184.3, "customers": 3247, "net_revenue_retention_pct": 118, "gross_margin_pct": 74.0, "employees": 410}
+  ]
+}

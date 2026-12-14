@@ -1,0 +1,18 @@
+{
+  "3": [{"target": "$1.07bn", "truth": "ok", "note": "held-out level"},
+        {"target": "0.4%", "truth": "ok", "note": "held-out change"}],
+  "4": [{"target": "5.1%", "truth": "ok", "note": "held-out change"}],
+  "5": [{"target": "80 bps", "truth": "ok", "note": "held-out points change (lower is better)"},
+        {"target": "89.1%", "truth": "ok", "note": "held-out level"}],
+  "6": [{"target": "655k", "truth": "ok", "note": "held-out level"},
+        {"target": "7%", "truth": "ok", "note": "held-out change"}],
+  "7": [{"target": "$1,630", "truth": "ok", "note": "held-out qualifier"}],
+  "8": [{"target": "$136m", "truth": "ok", "note": "held-out level"},
+        {"target": "$149m", "truth": "ok", "note": "held-out base level"}],
+  "9": [{"target": "$4.18bn", "truth": "ok", "note": "held-out sum over quarters"}],
+  "10": [{"target": "641k", "truth": "period"}],
+  "11": [{"target": "98.1%", "truth": "transpose"}],
+  "12": [{"target": "5.1%", "truth": "base"}],
+  "13": [{"target": "$163m", "truth": "transpose"}],
+  "14": [{"target": "$1.07 million", "truth": "scale"}]
+}

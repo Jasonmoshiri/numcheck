@@ -1,0 +1,20 @@
+{
+  "3": [{"target": "$1.42M", "truth": "ok", "note": "held-out level"},
+        {"target": "6.1%", "truth": "ok", "note": "held-out change"}],
+  "4": [{"target": "12.6%", "truth": "ok", "note": "held-out change over two months"}],
+  "5": [{"target": "52", "truth": "ok", "note": "held-out level"}],
+  "6": [{"target": "1.6%", "truth": "ok", "note": "held-out level"},
+        {"target": "2.1%", "truth": "ok", "note": "held-out base level"}],
+  "7": [{"target": "$380k", "truth": "ok", "note": "held-out level"}],
+  "8": [{"target": "$9.1M", "truth": "ok", "note": "held-out level"},
+        {"target": "24", "truth": "ok", "note": "held-out runway (cash / burn)"}],
+  "9": [{"target": "71", "truth": "ok", "note": "held-out level"},
+        {"target": "66", "truth": "ok", "note": "held-out base level"}],
+  "10": [{"target": "$6.8M", "truth": "ok", "note": "held-out level"},
+         {"target": "214", "truth": "ok", "note": "held-out level"}],
+  "11": [{"target": "58", "truth": "digit"}],
+  "12": [{"target": "$395k", "truth": "period"}],
+  "13": [{"target": "0.5%", "truth": "points"}],
+  "14": [{"target": "76", "truth": "digit"}],
+  "15": [{"target": "16%", "truth": "digit"}]
+}

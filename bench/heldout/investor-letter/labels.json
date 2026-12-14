@@ -1,0 +1,17 @@
+{
+  "3": [{"target": "$184 million", "truth": "ok", "note": "held-out level"},
+        {"target": "41%", "truth": "ok", "note": "held-out change"},
+        {"target": "3,200", "truth": "ok", "note": "held-out qualifier"}],
+  "4": [{"target": "118%", "truth": "ok", "note": "held-out level"}],
+  "5": [{"target": "tripled", "truth": "ok", "note": "held-out multiple over two years"},
+        {"target": "1,150", "truth": "ok", "note": "held-out level"}],
+  "6": [{"target": "74%", "truth": "ok", "note": "held-out level"},
+        {"target": "71%", "truth": "ok", "note": "held-out base level"}],
+  "7": [{"target": "410", "truth": "ok", "note": "held-out level"}],
+  "8": [{"target": "$450,000", "truth": "ok", "note": "held-out per-employee ratio"}],
+  "9": [{"target": "31%", "truth": "digit"}],
+  "10": [{"target": "121%", "truth": "digit"}],
+  "11": [{"target": "3,427", "truth": "transpose"}],
+  "12": [{"target": "$130.6 million", "truth": "period"}],
+  "13": [{"target": "3 percentage points", "truth": "ok", "note": "held-out points change"}]
+}

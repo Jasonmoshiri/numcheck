@@ -1,0 +1,17 @@
+{
+  "3": [{"target": "€612m", "truth": "ok", "note": "held-out level"},
+        {"target": "8.3%", "truth": "ok", "note": "held-out change"}],
+  "4": [{"target": "4.1%", "truth": "ok", "note": "held-out level"}],
+  "5": [{"target": "52.4%", "truth": "ok", "note": "held-out level"},
+        {"target": "60 basis points", "truth": "ok", "note": "held-out points change"}],
+  "6": [{"target": "€71m", "truth": "ok", "note": "held-out level"},
+        {"target": "11.6%", "truth": "ok", "note": "held-out margin"}],
+  "7": [{"target": "148", "truth": "ok", "note": "held-out level"}],
+  "8": [{"target": "23%", "truth": "ok", "note": "held-out level"}],
+  "9": [{"target": "€1.18bn", "truth": "ok", "note": "held-out sum over halves"}],
+  "10": [{"target": "12%", "truth": "rounding"}],
+  "11": [{"target": "3 points", "truth": "digit"}],
+  "12": [{"target": "€568m", "truth": "period"}],
+  "13": [{"target": "54.2%", "truth": "transpose"}],
+  "14": [{"target": "152", "truth": "digit"}]
+}

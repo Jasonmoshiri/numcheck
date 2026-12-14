@@ -1,0 +1,22 @@
+{
+  "3": [{"target": "$2.31 billion", "truth": "ok", "note": "held-out level"},
+        {"target": "12%", "truth": "ok", "note": "held-out change"}],
+  "4": [{"target": "47.2%", "truth": "ok", "note": "held-out level"},
+        {"target": "130 basis points", "truth": "ok", "note": "held-out points change"}],
+  "5": [{"target": "$412 million", "truth": "ok", "note": "held-out level"},
+        {"target": "17.8%", "truth": "ok", "note": "held-out margin"}],
+  "6": [{"target": "$301 million", "truth": "ok", "note": "held-out level"},
+        {"target": "$2.14", "truth": "ok", "note": "held-out level"},
+        {"target": "$1.87", "truth": "ok", "note": "held-out base level"}],
+  "7": [{"target": "$1.38 billion", "truth": "ok", "note": "held-out level"},
+        {"target": "60%", "truth": "ok", "note": "held-out share"}],
+  "8": [{"target": "4%", "truth": "ok", "note": "held-out change"},
+        {"target": "$930 million", "truth": "ok", "note": "held-out level"}],
+  "9": [{"target": "18%", "truth": "ok", "note": "held-out change"}],
+  "10": [{"target": "$679 million", "truth": "ok", "note": "held-out gross profit minus operating income"}],
+  "11": [{"target": "$388 million", "truth": "invented"}],
+  "12": [{"target": "21%", "truth": "digit"}],
+  "13": [{"target": "$640 million", "truth": "invented"}],
+  "14": [{"target": "$2.41", "truth": "transpose"}],
+  "15": [{"target": "$351 million", "truth": "period"}]
+}
