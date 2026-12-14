@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "numcheck"
+version = "0.1.0"
+description = "Check every number in an AI-written summary against its sources: found, derived (formula shown), contradicted (with the likely reason) or unsupported. No model, no network."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Jason Moshiri" }]
+keywords = ["fact-checking", "hallucination", "grounding", "numbers", "llm", "mcp", "model-context-protocol", "finance"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.scripts]
+numcheck = "numcheck.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Jasonmoshiri/numcheck"
+
+[tool.setuptools.packages.find]
+where = ["src"]

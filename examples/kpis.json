@@ -1,0 +1,5 @@
+{"company": "Corvane Analytics", "currency": "USD", "unit": "millions",
+ "quarters": [
+   {"quarter": "Q3 2025", "arr": 15200, "net_revenue_retention_pct": 112, "customers": 8450},
+   {"quarter": "Q2 2025", "arr": 14100, "net_revenue_retention_pct": 110, "customers": 8120}
+ ]}
